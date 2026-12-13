@@ -1,0 +1,21 @@
+{
+  "name": "study-with-me",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:pages": "npm run build && node scripts/build-pages.mjs",
+    "start": "npm run build && node dist/src/server.js",
+    "test": "npm run build && jasmine --config=jasmine.json"
+  },
+  "devDependencies": {
+    "@types/jasmine": "^5.1.0",
+    "@types/node": "^22.0.0",
+    "jasmine": "^5.6.0",
+    "typescript": "^5.7.0"
+  },
+  "overrides": {
+    "glob": "^14.0.6"
+  }
+}
